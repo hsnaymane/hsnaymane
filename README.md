@@ -43,16 +43,18 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 ---
 
 ## 📌 Featured Projects
 
-- **[AI vs. Human Source Code Origin Detector (Bachelor's Capstone / PFE)](https://github.com/hsnaymane/codebert-ai-code-detector)**  
-  Cleaned and processed **800,000+ Python code snippets** (HMCorp), fine-tuned **CodeBERT** with **LoRA** (0.7% trainable parameters) achieving **>92% accuracy**, and deployed a **Streamlit** prototype.
+- **[AI vs. Human Source Code Origin Detector (PFE)](https://github.com/hsnaymane/codebert-ai-code-detector)**  
+  Cleaned and processed **800,000+ Python code snippets** (HMCorp), fine-tuned **CodeBERT** with **LoRA** (0.7% trainable parameters) achieving **>92% accuracy**, and built an explainable **Streamlit** app with token saliency.
+- **[E-Commerce Sales Analytics — Power BI & Star Schema](https://github.com/hsnaymane/ecommerce-sales-powerbi-star-schema)**  
+  Normalized raw e-commerce transaction data into a **4-table Star Schema** (`Fact_Ventes` + `Dim_*`), created **DAX** KPI measures, and built an interactive Power BI dashboard.
 - **[Instagram ML Recommender](https://github.com/hsnaymane/Instagram-ML-recommender)**  
   End-to-end content recommendation engine combining a **MySQL** relational database, **Cosine Similarity**, a **Random Forest** classifier, and a **Tkinter** desktop UI.
-
 ---
 
 ## 🌐 Languages & Certifications
