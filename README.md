@@ -48,7 +48,7 @@
 
 ## 📌 Featured Projects
 
-- **AI vs. Human Source Code Origin Detector (Bachelor's Capstone / PFE)**  
+- **[AI vs. Human Source Code Origin Detector (Bachelor's Capstone / PFE)](https://github.com/hsnaymane/codebert-ai-code-detector)**  
   Cleaned and processed **800,000+ Python code snippets** (HMCorp), fine-tuned **CodeBERT** with **LoRA** (0.7% trainable parameters) achieving **>92% accuracy**, and deployed a **Streamlit** prototype.
 - **[Instagram ML Recommender](https://github.com/hsnaymane/Instagram-ML-recommender)**  
   End-to-end content recommendation engine combining a **MySQL** relational database, **Cosine Similarity**, a **Random Forest** classifier, and a **Tkinter** desktop UI.
